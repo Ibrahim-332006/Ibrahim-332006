@@ -1,24 +1,24 @@
-# Hello there 👋
+# 👋 Hello World! I'm Ibrahim Mohamed  
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=ibrahim-mohamed.ibrahim-mohamed)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
+![Profile Views](https://komarev.com/ghpvc/?username=ibrahim-mohamed&color=6aa6f8)
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badge/)
+[![GitHub followers](https://img.shields.io/github/followers/ibrahim-mohamed?label=Follow&style=social)](https://github.com/ibrahim-mohamed)
 
 ```python
-#!/usr/bin/python
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-
 
 class DataAnalyst:
 
     def __init__(self):
         self.name = "Ibrahim Mohamed"
         self.role = "Data Analyst"
-        self.languages = ["Python", "C++"]
+        self.skills = ["Python", "Data Visualization", "C++", "Machine Learning"]
+        self.passion = "Turning data into decisions 💡"
 
     def say_hi(self):
-        print("Welcome to my GitHub! I love analyzing data and building smart solutions with Python & C++.")
+        print(f"Hey there 👋, I'm {self.name} — a {self.role} who loves {self.passion}.")
 
 
 me = DataAnalyst()
 me.say_hi()
-
