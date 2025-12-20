@@ -1,7 +1,7 @@
-# 💀 ادخل إذا كنت تجرؤ
+# 👋 Hello There
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/H7S8DBZJGoS9V2BAsU/giphy.gif" width="700" alt="Anime Hacking GIF">
+  <img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="700" alt="Cybersecurity GIF">
 </div>
 
 ---
@@ -9,30 +9,22 @@
 # 🧑‍💻 About Me
 
 Hi, I'm **Ibrahim Mohamed** 👋  
-A **Cybersecurity Researcher & Data Analyst** passionate about continuous learning and development 💡  
-I love securing systems and turning data into insights using modern analysis tools and creative thinking.  
-Always exploring new ways to learn and grow in the field of **Cybersecurity & AI** 🛡️  
+A **Cybersecurity Enthusiast & Ethical Hacker** passionate about protecting systems and networks 🔒  
+I love exploring vulnerabilities, securing applications, and turning security insights into actionable measures.  
+Always learning about **Penetration Testing, Network Security & Threat Intelligence** 🛡️  
 
 ---
 
 # 🧠 Skills & Tools
 
-### 🛡️ Cybersecurity & Hacking
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-4E9A06?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ethical_Hacking-red?style=for-the-badge&logo=hack-the-box&logoColor=white"/>
-</p>
-
-### 📊 Data Analysis & Programming
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Metasploit-0C0C0C?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-009639?style=for-the-badge&logo=nmap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-003D6C?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
@@ -54,9 +46,13 @@ Always exploring new ways to learn and grow in the field of **Cybersecurity & AI
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=radical" alt="Ibrahim's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=dark" alt="Ibrahim's GitHub Stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=radical" alt="GitHub Streak Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark" alt="GitHub Streak Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=dark" alt="Top Languages"/>
 </p>
