@@ -1,7 +1,7 @@
 # 🕵️‍♂️ Enter if You Dare
 
 <div align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="700" alt="Anonymous Hacker GIF">
+  <img src="https://media.giphy.com/media/l41lFw057lAJQMwg0/giphy.gif" width="700" alt="Dark Hooded Hacker">
 </div>
 
 ---
@@ -10,19 +10,19 @@
 
 Hi, I'm **Ibrahim Mohamed** 👋  
 A **Cybersecurity Enthusiast & Ethical Hacker** passionate about protecting systems and networks 🔒  
-I love exploring vulnerabilities, securing applications, and turning security insights into actionable measures.  
-Always learning about **Penetration Testing, Network Security & Threat Intelligence** 🛡️  
+I focus on finding vulnerabilities, securing systems, and thinking like an attacker to defend like a professional.  
+Always learning **Penetration Testing, Network Security & Ethical Hacking** 🛡️  
 
 ---
 
 # 🧠 Skills & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Metasploit-0C0C0C?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nmap-009639?style=for-the-badge&logo=nmap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-0C0C0C?style=for-the-badge&logo=metasploit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Wireshark-003D6C?style=for-the-badge&logo=wireshark&logoColor=white"/>
   <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -32,21 +32,31 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
 
 # 🛠 Projects & Labs
 
-- **CTF Challenges:** HackTheBox & TryHackMe  
-- **Penetration Testing:** Web & Network Security  
-- **Security Research:** Vulnerability analysis & exploitation  
+- 🔐 **CTF Challenges** (TryHackMe – HackTheBox)  
+- 🌐 **Web Penetration Testing**  
+- 🧠 **Network Attacks & Defense**  
+- 📄 **Vulnerability Analysis & Reports**
 
 ---
 
 # 🔗 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/Ibrahim-332006"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ibrahim-shaheen-34b801366"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/iprahem_moham7d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.facebook.com/share/1CX5W7YbfA/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://t.me/iprahem_mohamed"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="mailto:44iprahim555@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/Ibrahim-332006">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ibrahim-shaheen-34b801366">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/iprahem_moham7d">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://t.me/iprahem_mohamed">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+  <a href="mailto:44iprahim555@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
