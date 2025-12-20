@@ -1,7 +1,7 @@
-# 🕵️‍♂️ Enter if You Dare
+# 🕵️‍♂️ ادخل إذا كنت تجرؤ | Enter if You Dare
 
 <div align="center">
-  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" width="700" alt="Hacker GIF">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3NueXJ6M3B3bm16dnV4YmR4eXh5eXh5eXh5eXh5eXh5eXh5ZSZlcD12MV9pbnRlcm5hbV9naWZfYnlfaWQmY3Q9Zw/LssS9S3pZ8F9u/giphy.gif" width="700" alt="Anime Hacker GIF">
 </div>
 
 ---
@@ -59,8 +59,4 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark" alt="GitHub Streak Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=dark" alt="Top Languages"/>
 </p>
