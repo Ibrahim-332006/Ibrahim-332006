@@ -1,7 +1,7 @@
 # 🕵️‍♂️ Enter if You Dare
 
 <div align="center">
-  <img src="https://github.com/Ibrahim-332006/your-repo-name/raw/main/EB33278B-A7EE-4F68-80F9-F34C3BF45077.png" width="700" alt="Anime Hacker">
+  <img src="https://w0.peakpx.com/wallpaper/706/137/HD-wallpaper-hacker-hackers-computer-anime.jpg" width="700" alt="Anime Hacker">
 </div>
 
 ---
