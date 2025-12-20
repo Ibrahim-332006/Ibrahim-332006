@@ -1,7 +1,7 @@
-# 👋 Hello There
+# 🕵️‍♂️ Enter if You Dare
 
 <div align="center">
-  <img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="700" alt="Cybersecurity GIF">
+  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" width="700" alt="Hacker GIF">
 </div>
 
 ---
@@ -27,6 +27,14 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
   <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
+
+---
+
+# 🛠 Projects & Labs
+
+- **CTF Challenges:** Solved various HackTheBox & TryHackMe labs  
+- **Penetration Testing:** Web apps, networks, and small business infrastructures  
+- **Security Research:** Exploring vulnerabilities and documenting exploits  
 
 ---
 
