@@ -1,7 +1,7 @@
 # 🕵️‍♂️ Enter if You Dare
 
 <div align="center">
-  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" width="700" alt="Hacker GIF">
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="700" alt="Anonymous Hacker GIF">
 </div>
 
 ---
@@ -32,9 +32,9 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
 
 # 🛠 Projects & Labs
 
-- **CTF Challenges:** Solved various HackTheBox & TryHackMe labs  
-- **Penetration Testing:** Web apps, networks, and small business infrastructures  
-- **Security Research:** Exploring vulnerabilities and documenting exploits  
+- **CTF Challenges:** HackTheBox & TryHackMe  
+- **Penetration Testing:** Web & Network Security  
+- **Security Research:** Vulnerability analysis & exploitation  
 
 ---
 
@@ -54,13 +54,13 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=dark" alt="Ibrahim's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=dark"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark" alt="GitHub Streak Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=dark" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=dark"/>
 </p>
