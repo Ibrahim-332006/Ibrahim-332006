@@ -1,7 +1,7 @@
 # 🕵️‍♂️ ادخل إذا كنت تجرؤ | Enter if You Dare
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3NueXJ6M3B3bm16dnV4YmR4eXh5eXh5eXh5eXh5eXh5eXh5ZSZlcD12MV9pbnRlcm5hbV9naWZfYnlfaWQmY3Q9Zw/LssS9S3pZ8F9u/giphy.gif" width="700" alt="Anime Hacker GIF">
+  <img src="https://media.rawline.com/ghost-in-the-shell.gif" width="700" alt="Anime Hacker GIF">
 </div>
 
 ---
@@ -30,33 +30,9 @@ Always learning about **Penetration Testing, Network Security & Threat Intellige
 
 ---
 
-# 🛠 Projects & Labs
-
-- **CTF Challenges:** Solved various HackTheBox & TryHackMe labs  
-- **Penetration Testing:** Web apps, networks, and small business infrastructures  
-- **Security Research:** Exploring vulnerabilities and documenting exploits  
-
----
-
 # 🔗 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Ibrahim-332006"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/ibrahim-shaheen-34b801366"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/iprahem_moham7d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.facebook.com/share/1CX5W7YbfA/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://t.me/iprahem_mohamed"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="mailto:44iprahim555@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=dark" alt="Ibrahim's GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark" alt="GitHub Streak Stats"/>
 </p>
