@@ -1,66 +1,114 @@
-# 🕵️‍♂️ Enter if You Dare
-
+<!-- ===== HEADER ===== -->
 <div align="center">
-  <img src="https://w0.peakpx.com/wallpaper/706/137/HD-wallpaper-hacker-hackers-computer-anime.jpg" width="700" alt="Anime Hacker">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ibrahim%20Mohamed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Node.js%20%7C%20MongoDB%20%7C%20SQL&descAlignY=60&descSize=20" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ibrahim+%F0%9F%91%8B;I+build+fast+%26+scalable+web+apps+%F0%9F%9A%80;Node.js+%7C+Express+%7C+MongoDB+%7C+SQL;Turning+ideas+into+clean+code+%F0%9F%92%BB" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ibrahim-332006&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" alt="status"/>
+
 </div>
 
 ---
 
-# 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-Hi, I'm **Ibrahim Mohamed** 👋  
-A **Cybersecurity Enthusiast & Ethical Hacker** passionate about protecting systems and networks 🔒  
-I love exploring vulnerabilities, securing applications, and turning security insights into actionable measures.  
-Always learning about **Penetration Testing, Network Security & Threat Intelligence** 🛡️  
+```js
+const ibrahim = {
+  name: "Ibrahim Mohamed",
+  role: "Full-Stack Web Developer",
+  focus: ["Node.js", "JavaScript", "MongoDB", "SQL", "REST APIs"],
+  currentlyLearning: ["System Design", "TypeScript", "Docker"],
+  funFact: "I turn coffee into clean APIs ☕",
+};
+```
+
+- 🚀 I build **backend services & dynamic web apps** with Node.js
+- 🗄️ I design and optimize **SQL & NoSQL (MongoDB)** databases
+- 🌐 I love crafting clean, responsive, and fast web experiences
+- 📚 Always learning, always shipping
 
 ---
 
-# 🧠 Skills & Tools
+## 🧠 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,express,mongodb,mysql,postgres,html,css,java,git,github,linux&perline=6" alt="skills"/>
+
+</div>
+
+<details>
+<summary><b>📦 More tools I use</b></summary>
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Metasploit-0C0C0C?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-009639?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-003D6C?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
----
-
-# 🛠 Projects & Labs
-
-- **CTF Challenges:** Solved various HackTheBox & TryHackMe labs  
-- **Penetration Testing:** Web apps, networks, and small business infrastructures  
-- **Security Research:** Exploring vulnerabilities and documenting exploits  
+</details>
 
 ---
 
-# 🔗 Connect With Me
+## 🛠 Projects & Experience
 
-<p align="center">
-  <a href="https://github.com/Ibrahim-332006"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ibrahim-shaheen-34b801366"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/iprahem_moham7d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.facebook.com/share/1CX5W7YbfA/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://t.me/iprahem_mohamed"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="mailto:44iprahim555@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+| 🔹 Area | 📝 Details |
+|--------|-----------|
+| **Backend Development** | REST APIs, authentication (JWT), CRUD apps with Node.js & Express |
+| **Databases** | MongoDB (Mongoose) & SQL — schema design, queries, joins, indexing |
+| **Web Development** | Responsive front-ends with HTML, CSS & vanilla JavaScript |
+| **Security Mindset** | Secure coding, input validation, and safe API practices 🔒 |
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=dark" alt="Ibrahim's GitHub Stats"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=dark" alt="GitHub Streak Stats"/>
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ibrahim-332006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="langs"/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-332006&layout=compact&theme=dark" alt="Top Languages"/>
-</p>
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ibrahim-332006&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=6" alt="trophies"/>
+
+</div>
+
+---
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Ibrahim-332006"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ibrahim-shaheen-34b801366"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/iprahem_moham7d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://www.facebook.com/share/1CX5W7YbfA/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
+<a href="https://t.me/iprahem_mohamed"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="mailto:44iprahim555@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+> 💬 *"First, solve the problem. Then, write the code."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+
+</div>
+
