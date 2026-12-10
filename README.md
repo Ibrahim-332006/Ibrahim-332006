@@ -1,10 +1,10 @@
 <!-- ===== HEADER ===== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ibrahim%20Mohamed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Node.js%20%7C%20MongoDB%20%7C%20SQL&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ibrahim%20Mohamed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%7C%20Node.js%20%7C%20MongoDB%20%7C%20SQL&descAlignY=60&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ibrahim+%F0%9F%91%8B;I+build+fast+%26+scalable+web+apps+%F0%9F%9A%80;Node.js+%7C+Express+%7C+MongoDB+%7C+SQL;Turning+ideas+into+clean+code+%F0%9F%92%BB" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ibrahim+%F0%9F%91%8B;I+build+fast+%26+scalable+web+apps+%F0%9F%9A%80;React+%7C+Vite+%7C+Node.js+%7C+Express;MongoDB+%7C+SQL+%7C+REST+APIs;Turning+ideas+into+clean+code+%F0%9F%92%BB" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -22,12 +22,13 @@
 const ibrahim = {
   name: "Ibrahim Mohamed",
   role: "Full-Stack Web Developer",
-  focus: ["Node.js", "JavaScript", "MongoDB", "SQL", "REST APIs"],
+  focus: ["React", "Vite", "Node.js", "JavaScript", "MongoDB", "SQL", "REST APIs"],
   currentlyLearning: ["System Design", "TypeScript", "Docker"],
   funFact: "I turn coffee into clean APIs ☕",
 };
 ```
 
+- ⚛️ I build **modern front-ends** with React & Vite
 - 🚀 I build **backend services & dynamic web apps** with Node.js
 - 🗄️ I design and optimize **SQL & NoSQL (MongoDB)** databases
 - 🌐 I love crafting clean, responsive, and fast web experiences
@@ -39,7 +40,7 @@ const ibrahim = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,mongodb,mysql,postgres,html,css,java,git,github,linux&perline=6" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=js,react,vite,nodejs,express,mongodb,mysql,postgres,html,css,java,git,github,linux&perline=7" alt="skills"/>
 
 </div>
 
@@ -48,6 +49,8 @@ const ibrahim = {
 <br/>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -67,9 +70,10 @@ const ibrahim = {
 
 | 🔹 Area | 📝 Details |
 |--------|-----------|
+| **Frontend Development** | React apps built with Vite, component-based UI, responsive design |
 | **Backend Development** | REST APIs, authentication (JWT), CRUD apps with Node.js & Express |
 | **Databases** | MongoDB (Mongoose) & SQL — schema design, queries, joins, indexing |
-| **Web Development** | Responsive front-ends with HTML, CSS & vanilla JavaScript |
+| **Web Development** | Responsive front-ends with HTML, CSS & JavaScript |
 | **Security Mindset** | Secure coding, input validation, and safe API practices 🔒 |
 
 ---
@@ -83,7 +87,7 @@ const ibrahim = {
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-332006&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=Ibrahim-332006&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
 
 <br/><br/>
 
@@ -111,4 +115,3 @@ const ibrahim = {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
 </div>
-
